@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## COM1028 Software Engineering - FlickFinder
 
 This is the starting project for the COM1028 Software Engineering module. This project is a simple application that provides a RESTful API for accessing a movie database. The database is a simple SQLite database that contains information about movies, people, and their relationships.
@@ -53,3 +54,7 @@ Although the development database is simple, it has a lot of data. This can make
 6. To run the project, right click on the project in the package explorer and locate `src/main/java/com/flickfinder/Main.java`, right click on this file and select Run As -> Java Application.
 
 7. Open a browser. Ideally one with JSON rendering capabilities (e.g.Firefox or Chrome with a JSON extension). In the address bar, type `http://localhost:8000`. If all has gone well, you should see the API documentation.
+=======
+# FlickFinder
+A Java-based RESTful API for accessing an IMDb movie database, developed as part of the COM1028 Software Engineering module at the University of Surrey. Built using Javalin, SQLite and Maven, with JUnit, Mockito and REST Assured for testing. The API provides access to movie, people and relationship data.
+>>>>>>> b8d443475d47072a07de21c98387834cd87a2e41
